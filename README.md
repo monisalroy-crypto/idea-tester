@@ -25,3 +25,7 @@ You need no business or technical background. It works for businesses, nonprofit
 ## Limits
 
 The answer is a way of thinking, not proof that an idea will succeed or fail. It does not replace legal, medical, tax, financial or safety advice. Do not paste customer records, passwords or an employer's private information into an AI chat.
+
+## License
+
+MIT. You can use, change, share and sell it if you keep the copyright and license notice. See [LICENSE](LICENSE). Some steps are adapted from founder-skill by Jake Schincariol, also MIT. Its notice is in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
