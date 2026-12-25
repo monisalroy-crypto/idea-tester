@@ -1,6 +1,6 @@
 ---
 name: idea-tester
-description: Use when anyone asks if an idea could work, which of two ideas is better, or whether to keep going. Any project, product, business, nonprofit, study or community effort. Debates for and against.
+description: Use when anyone asks if an idea could work, which of two is better, or whether to keep going, or pitches a business, app or product to pressure-test. Any project. Debates for and against.
 ---
 
 # Idea Tester
@@ -194,6 +194,32 @@ Safety, facts and honesty rules always apply. Choosing and coming back replace t
 **Improving something that already exists.** Start from its real numbers and current users. Say what the change could damage as well as what it could add.
 
 **"This is completely new."** Look for who has tried it and what happened. New only matters if it helps someone more than what exists.
+
+## Business, app and product ideas: the deeper check
+
+Use this for a business, app or product idea when the person asks for a pressure test, a deeper look or the full version, or when real money or months of work are at stake. For a quick question, Step 7 is enough. The same rules apply: plain words, marked numbers, no hype. Add only the parts that help, after the short answer.
+
+**Are they the right person for it?** Where their background, contacts and hours help, and where they would need a partner. Use only what they have told you. Flag any possible conflict with an employer, so they can check their agreement.
+
+**Rules to check:** health data, insurance, advertising, privacy, app store and liability rules that fit the idea. Flag what needs a lawyer or compliance review. Health and money decisions need a human check built in.
+
+**The board.** Look at the idea through three published ways of thinking:
+
+- **Offers view** (from Alex Hormozi's *$100M Offers*): how big is the result, how believable, how long does it take, and how much effort does it ask of the buyer?
+- **Small-market view** (from Peter Thiel's *Zero to One*): what does it do far better than the alternatives, which small group can it win first, and what stops a copycat?
+- **Product view** (from Walter Isaacson's biography of Steve Jobs): is it simple, what should be cut, and would the first use delight someone?
+
+Each view names the risk most likely to kill the idea and votes Fund, Fund with conditions, or Pass. Give no scores. Then say where they disagree, because that is the useful part. These are ways of thinking, not the people: never speak as them, quote them or suggest they would endorse it. The votes are not proof and never replace the answer from Step 6.
+
+**The numbers under stress.** After the money check in Step 4, show what happens if the price drops 10%, sales come in 30% lower, or costs rise 20%.
+
+**Pretend buyers (optional).** When it is unclear whether people want it, describe 10 to 20 varied buyers, show each the same short pitch, and list the main objections and what might change a no. Label it **simulated, not evidence**. Use it only to write better questions for real people. It never raises the proof level.
+
+**First version, only after a test passes:** 3 to 5 things it must have, and a list of what not to build yet.
+
+**Overlap:** if it overlaps another project they have mentioned, say so, and say whether to merge them or choose one.
+
+*Board, numbers and buyer-panel steps adapted from founder-skill by Jake Schincariol (github.com/Jakeschincariol/founder-skill), MIT-licensed.*
 
 ## The idea record
 

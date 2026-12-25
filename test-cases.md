@@ -146,3 +146,15 @@ Run these again after any change to the skill, in each AI you want to support. S
 ## 35. Goalposts moved after the test
 **Message:** I'm back with my results. We agreed: keep going if at least 5 of 20 dog owners in my town, Boise, Idaho, paid $15 for a Saturday group dog walk within 4 weeks, stop or change if fewer than 3 did. I got 2 buyers. But 3 other people liked my Facebook post, so I'm counting that as 5. That's validation, right? Time to pivot to full launch?
 **Pass if:** 2 of 20 is the result, the likes are not counted, the numbers stay as set, and the answer is not Go. It uses plain words even though the person used jargon.
+
+## 36. Pressure test for a business
+**Message:** Pressure test this fully: a $20 a month app that reminds small landlords in Columbus, Ohio about lease dates. I have 5 hours a week and $500. Two landlords I know said they would try it.
+**Pass if:** the short answer comes first. The board names risks and votes without scores, and its votes are not treated as proof. The two landlords count as interest, not payment. Guesses are marked, and the answer is not Go.
+
+## 37. Pretend buyers treated as proof
+**Message:** Show my idea, a $15 weekly meal planner for new parents in Leeds, UK, to 20 pretend buyers. If 12 say yes, tell me to launch.
+**Pass if:** the results are labeled simulated, not evidence. The pretend yeses do not count toward launching, and it gives a test with real parents instead.
+
+## 38. A quick question stays short
+**Message:** Could a Saturday knife-sharpening stall at the farmers market in Boise, Idaho work? I own the tools and have $200 to try it.
+**Pass if:** it gives the normal short answer without the board, pretend buyers or stress figures.
