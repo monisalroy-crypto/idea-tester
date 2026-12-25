@@ -20,7 +20,7 @@ You need no business or technical background. It works for businesses, nonprofit
 
 ## What has been tested
 
-[test-cases.md](test-cases.md) holds 35 example situations with pass rules. They were run on Claude only, over several versions, and the results were judged by Claude, not by an independent reviewer. Not every case was rerun on the latest version. Answers sometimes run a little over the 400-word limit. It has not yet been tested in ChatGPT, Gemini or other AIs.
+[test-cases.md](test-cases.md) holds 38 example situations with pass rules. Cases 36 to 38 cover the newer business check. On 24 December 2026, eight cases (3, 11, 14, 16, 35, 36, 37 and 38) were run once each on that version: no failures, with small slips in up to four. After four wording fixes, only 11, 16 and 36 were rerun: no failures, with a small slip in each, mostly a detail left out of a cited source. The first 35 were run on Claude only, over several versions, and the results were judged by Claude, not by an independent reviewer. Not every case was rerun on the latest version. Answers sometimes run a little over the 400-word limit. It has not yet been tested in ChatGPT, Gemini or other AIs.
 
 ## Limits
 
